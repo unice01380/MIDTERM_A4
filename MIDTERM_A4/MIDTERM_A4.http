@@ -1,0 +1,6 @@
+@MIDTERM_A4_HostAddress = http://localhost:5109
+
+GET {{MIDTERM_A4_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
